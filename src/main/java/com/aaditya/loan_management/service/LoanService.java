@@ -24,18 +24,6 @@ import java.util.List;
 
         LoanResponse closeLoan(String loanNumber);
 
-
-
-        // yaha par humne cleaner architecture rakhne ki koshish kari h
-
-        /*
-        LoanResponse getLoanByLoanNumber(String loanNumber);
-
-        List<LoanResponse> getCurrentUserLoans();
-
-        List<LoanResponse> getCurrentUserLoansByStatus(String loanStatus);
-
-         */
     }
 
 

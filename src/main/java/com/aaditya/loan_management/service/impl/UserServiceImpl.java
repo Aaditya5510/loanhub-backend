@@ -28,7 +28,6 @@ public class UserServiceImpl implements UserService {
 
     private final UserMapper userMapper;
 
-    // yeh class PasswordEncoderConfig bnane ke baad aayi h
     private final PasswordEncoder passwordEncoder;
 
     @Override
@@ -62,22 +61,6 @@ public class UserServiceImpl implements UserService {
 
         return userMapper.toResponse(user);
 
-        // yaha par maine code ko reusable karne ke liyea new methods bnaye h aur code redundacny prevent karne ki kosish kari h
-
-       /* Authentication authentication = SecurityContextHolder
-                .getContext()
-                .getAuthentication();
-
-        String email = authentication.getName();
-
-        User user = userRepository.findByEmail(email)
-                .orElseThrow(() ->
-                        new RuntimeException("User not found."));
-
-        return userMapper.toResponse(user);
-
-
-        */
     }
 
     @Override
@@ -91,19 +74,6 @@ public class UserServiceImpl implements UserService {
             throw new ConflictException("Phone number already registered.");
         }
 
-        // yaha par bhi loan module ko clean rakhne ke liyea isse replace kar rhe h upar k ek line of code se
-
-      /*  Authentication authentication = SecurityContextHolder
-                .getContext()
-                .getAuthentication();
-
-        String email = authentication.getName();
-
-        User user = userRepository.findByEmail(email)
-                .orElseThrow(() ->
-                        new RuntimeException("User not found."));
-
-       */
 
         user.setFullName(request.getFullName());
         user.setPhoneNumber(request.getPhoneNumber());
@@ -118,19 +88,7 @@ public class UserServiceImpl implements UserService {
 
         User user = getAuthenticatedUser();
 
-        // yaha par bhi same code refactor due to loan module
 
-       /* Authentication authentication = SecurityContextHolder
-                .getContext()
-                .getAuthentication();
-
-        String email = authentication.getName();
-
-        User user = userRepository.findByEmail(email)
-                .orElseThrow(() ->
-                        new RuntimeException("User not found."));
-
-        */
 
         if (!passwordEncoder.matches(request.getCurrentPassword(), user.getPassword())) {
             throw new BadCredentialsException("Current password is incorrect.");

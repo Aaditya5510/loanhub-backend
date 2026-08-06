@@ -170,25 +170,5 @@ import java.util.List;
             return loanMapper.toResponse(updatedLoan);
         }
 
-
-
-        // jo hume code ko clean rakhne ke liyea LoanService se methods remove kra tha uske wajah se
-
-       /* @Override
-        public LoanResponse getLoanByLoanNumber(String loanNumber) {
-            throw new UnsupportedOperationException("Will be implemented in Get Loan feature.");
-        }
-
-        @Override
-        public List<LoanResponse> getCurrentUserLoans() {
-            throw new UnsupportedOperationException("Will be implemented in Get Loan feature.");
-        }
-
-        @Override
-        public List<LoanResponse> getCurrentUserLoansByStatus(String loanStatus) {
-            throw new UnsupportedOperationException("Will be implemented in Get Loan feature.");
-        }
-
-        */
     }
 
