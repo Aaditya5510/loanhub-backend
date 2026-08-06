@@ -4,22 +4,22 @@ Manage multiple loans, EMI schedules, payments, and financial insights with a pr
 
 ## Features
 
-* JWT Authentication
-* User & Profile Management
-* Multi-Loan Management
-* EMI Schedule Management
-* Payment Recording
-* Dashboard & Financial Insights
-* Input Validation
-* Global Exception Handling
-* RESTful APIs
-* Swagger (OpenAPI) Documentation
-* Docker Support
-* Railway Deployment
+- JWT Authentication
+- User & Profile Management
+- Multi-Loan Management
+- Automatic Loan Number Generation
+- EMI Calculation
+- Loan Amortization Calculation
+- Payment Recording
+- Dashboard & Financial Insights
+- Input Validation
+- Global Exception Handling
+- Swagger (OpenAPI) Documentation
+- Docker Support
 
 ## Tech Stack
 
-**Java 21 • Spring Boot • Spring Security • JWT • MySQL • Spring Data JPA • Hibernate • Maven • Swagger (OpenAPI) • Docker • Railway**
+**Java 21 • Spring Boot • Spring Security • JWT • MySQL • Spring Data JPA • Hibernate • Maven • Swagger (OpenAPI) • Docker**
 
 ## Architecture
 
@@ -39,16 +39,11 @@ Repository
 MySQL
 ```
 
-### Engineering Practices
-
-* Layered Architecture
-* DTO-based Request & Response Models
-* Entity ↔ DTO Mapper Layer
-* JWT Authentication
-* Global Exception Handling
-* Request Validation
-* Clean Package Structure
-* REST API Best Practices
+- Layered Architecture
+- Request & Response DTOs
+- Entity ↔ DTO Mapping
+- JWT Authentication
+- Global Exception Handling
 
 ## Run Locally
 
@@ -60,27 +55,15 @@ cd loanhub-backend
 docker compose up --build
 ```
 
-## Live Deployment
+## Live Demo
 
 **Backend API**
 
-```
 https://loanhub-backend-production.up.railway.app
-```
 
 **Swagger UI**
 
-```
 https://loanhub-backend-production.up.railway.app/swagger-ui/index.html
-```
-
-**OpenAPI Docs**
-
-```
-https://loanhub-backend-production.up.railway.app/v3/api-docs
-```
-
-## Roadmap
 
 ## Roadmap
 
