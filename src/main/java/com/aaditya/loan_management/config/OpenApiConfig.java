@@ -27,7 +27,7 @@ public class OpenApiConfig {
                                         LoanHub is a backend application that helps users manage multiple loans from different banks in one place.
                                         
                                         Key Features:
-                                        • JWT Authentication & Authorization
+                                        • JWT-based Authentication
                                         • Loan Management
                                         • Automatic EMI Schedule Generation
                                         • Payment Tracking
