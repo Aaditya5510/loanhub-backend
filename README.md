@@ -1,25 +1,29 @@
 # LoanHub Backend
 
-Manage multiple loans, EMI schedules, payments, and financial insights with a Spring Boot backend.
+Manage multiple loans, EMI schedules, payments, and financial insights with a production-oriented Spring Boot backend.
 
 ## Features
 
-- JWT Authentication
-- User & Profile Management
-- Multi-Loan Management
-- Automatic EMI Schedule Generation
-- Payment Recording
-- Dashboard & Financial Insights
-- Swagger API Documentation
-- Docker Support
+* JWT Authentication
+* User & Profile Management
+* Multi-Loan Management
+* EMI Schedule Management
+* Payment Recording
+* Dashboard & Financial Insights
+* Input Validation
+* Global Exception Handling
+* RESTful APIs
+* Swagger (OpenAPI) Documentation
+* Docker Support
+* Railway Deployment
 
 ## Tech Stack
 
-**Java 21 • Spring Boot • Spring Security • JWT • MySQL • Spring Data JPA • Hibernate • Maven • Swagger • Docker**
+**Java 21 • Spring Boot • Spring Security • JWT • MySQL • Spring Data JPA • Hibernate • Maven • Swagger (OpenAPI) • Docker • Railway**
 
 ## Architecture
 
-```
+```text
 Client
    │
    ▼
@@ -35,10 +39,16 @@ Repository
 MySQL
 ```
 
-- Layered Architecture
-- Request & Response DTOs
-- Entity ↔ DTO Mapper Layer
-- JWT Authentication & Global Exception Handling
+### Engineering Practices
+
+* Layered Architecture
+* DTO-based Request & Response Models
+* Entity ↔ DTO Mapper Layer
+* JWT Authentication
+* Global Exception Handling
+* Request Validation
+* Clean Package Structure
+* REST API Best Practices
 
 ## Run Locally
 
@@ -50,14 +60,33 @@ cd loanhub-backend
 docker compose up --build
 ```
 
-## API Documentation
+## Live Deployment
 
-After starting the application:
+**Backend API**
 
 ```
-http://localhost:8080/swagger-ui/index.html
+https://loanhub-backend-production.up.railway.app
+```
+
+**Swagger UI**
+
+```
+https://loanhub-backend-production.up.railway.app/swagger-ui/index.html
+```
+
+**OpenAPI Docs**
+
+```
+https://loanhub-backend-production.up.railway.app/v3/api-docs
 ```
 
 ## Roadmap
 
+## Roadmap
+
 - Role-Based Access Control (RBAC)
+- Unit & Integration Testing
+- Audit Logging
+- Redis Caching
+  
+
