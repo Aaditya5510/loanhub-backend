@@ -61,5 +61,3 @@ http://localhost:8080/swagger-ui/index.html
 ## Roadmap
 
 - Role-Based Access Control (RBAC)
-- Railway Deployment
-- Documentation Improvements
