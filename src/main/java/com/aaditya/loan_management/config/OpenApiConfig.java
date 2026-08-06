@@ -35,7 +35,13 @@ public class OpenApiConfig {
                                         • Financial Insights
                                         
                                         Tech Stack:
-                                        Java 21, Spring Boot, Spring Security, MySQL, JPA, JWT
+                                        Java 21, Spring Boot, Spring Security, Hibernate, Spring Data JPA, MySQL, JWT, Docker
+                                        
+                                        Deployment:
+                                        Railway
+                                        
+                                        Version:
+                                        v1.0
                                         """)
                                 .contact(
                                         new Contact()
